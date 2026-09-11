@@ -1,0 +1,2694 @@
+schema_version: 2
+updated_at: '2026-09-10'
+purpose: Référentiel maître des sources autorisées pour la revue de presse IA.
+rules:
+  closed_corpus: true
+  use_only_active_sources: true
+  zero_result_requires_secondary_check: true
+  temporal_consistency_check_required: true
+  notes:
+  - Ce fichier définit le corpus autorisé de la revue de presse.
+  - Une source sans URL confirmée doit être considérée comme non prête pour une automatisation stricte.
+  - La collecte doit être conduite source par source avant clustering et sélection.
+sources:
+- id: 01net
+  name: 01net
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.01net.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.01net.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3A01net.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3A01net.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: numerama
+  name: Numerama
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.numerama.com/
+    secondary: https://www.numerama.com/tech/
+    rss: null
+  verification:
+    primary_method: section_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.numerama.com/
+    secondary: https://www.numerama.com/tech/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anumerama.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anumerama.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: begeek
+  name: Begeek
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.begeek.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.begeek.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Abegeek.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Abegeek.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: frandroid
+  name: Frandroid
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.frandroid.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.frandroid.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Afrandroid.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Afrandroid.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: gnt
+  name: GNT / Generation-NT
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.generation-nt.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.generation-nt.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ageneration-nt.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ageneration-nt.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: korben
+  name: Korben
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: blog
+  urls:
+    primary: https://korben.info/
+    secondary: null
+    rss: https://korben.info/feed.xml
+  verification:
+    primary_method: rss_plus_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://korben.info/
+    secondary: null
+    rss: https://korben.info/feed.xml
+    site_search_ai: https://www.google.com/search?q=site%3Akorben.info+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Akorben.info+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: les_numeriques
+  name: Les Numériques
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.lesnumeriques.com/
+    secondary: https://www.lesnumeriques.com/intelligence-artificielle/
+    rss: null
+  verification:
+    primary_method: section_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.lesnumeriques.com/
+    secondary: https://www.lesnumeriques.com/intelligence-artificielle/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Alesnumeriques.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Alesnumeriques.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: phonandroid
+  name: Phonandroid
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.phonandroid.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.phonandroid.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aphonandroid.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aphonandroid.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: presse_citron
+  name: Presse-citron
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.presse-citron.net/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.presse-citron.net/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Apresse-citron.net+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Apresse-citron.net+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: journal_du_geek
+  name: Journal du Geek
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.journaldugeek.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.journaldugeek.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ajournaldugeek.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ajournaldugeek.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: geeek_org
+  name: Geeek.org
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: blog
+  urls:
+    primary: https://www.geeek.org/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.geeek.org/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ageeek.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ageeek.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: hitek
+  name: Hitek
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://hitek.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://hitek.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ahitek.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ahitek.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: silicon
+  name: Silicon
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.silicon.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.silicon.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Asilicon.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Asilicon.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: zdnet_france
+  name: ZDNet France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.zdnet.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.zdnet.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Azdnet.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Azdnet.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: journal_du_net
+  name: Journal du Net
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.journaldunet.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.journaldunet.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ajournaldunet.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ajournaldunet.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: lemagit
+  name: LeMagIT
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.lemagit.fr/
+    secondary: null
+    rss: https://www.lemagit.fr/rss/ContentSyndication.xml
+  verification:
+    primary_method: rss_plus_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.lemagit.fr/
+    secondary: null
+    rss: https://www.lemagit.fr/rss/ContentSyndication.xml
+    site_search_ai: https://www.google.com/search?q=site%3Alemagit.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Alemagit.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: clubic
+  name: Clubic
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.clubic.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.clubic.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aclubic.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aclubic.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: next_ink
+  name: Next.ink
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://next.ink/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://next.ink/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anext.ink+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anext.ink+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: le_monde_informatique
+  name: Le Monde Informatique
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.lemondeinformatique.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.lemondeinformatique.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Alemondeinformatique.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Alemondeinformatique.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: it_for_business
+  name: IT for Business
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.itforbusiness.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.itforbusiness.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aitforbusiness.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aitforbusiness.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: usine_digitale
+  name: L'Usine Digitale
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.usine-digitale.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.usine-digitale.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ausine-digitale.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ausine-digitale.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: usine_nouvelle
+  name: L'Usine Nouvelle
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.usinenouvelle.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.usinenouvelle.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ausinenouvelle.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ausinenouvelle.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: toms_guide_fr
+  name: Tom's Guide France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.tomsguide.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.tomsguide.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Atomsguide.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Atomsguide.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: toms_hardware_fr
+  name: Tom's Hardware France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.tomshardware.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.tomshardware.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Atomshardware.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Atomshardware.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: actuia
+  name: ActuIA
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.actuia.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.actuia.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aactuia.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aactuia.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: ia_news
+  name: IA News
+  active: false
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: null
+    secondary: null
+    rss: null
+  verification:
+    primary_method: configured_source
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  notes: Libellé trop générique pour identifier de façon fiable un domaine unique. Source désactivée jusqu'à confirmation explicite de son URL officielle.
+  discovery_urls:
+    primary: null
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=%22IA+News%22+%22intelligence+artificielle%22
+    site_search_recent: https://www.google.com/search?q=%22IA+News%22+AI
+    identity_resolution_search: https://www.google.com/search?q=%22IA+News%22+%22intelligence+artificielle%22+France
+  audit_status: unresolved_identity
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: false
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: pandia
+  name: PandIA
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://pandia.pro/
+    secondary: https://pandia.pro/actualite/
+    rss: null
+  verification:
+    primary_method: configured_source
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  notes: Domaine et rubrique Actualité IA retrouvés lors de l'audit web du 2026-09-10.
+  discovery_urls:
+    primary: https://pandia.pro/
+    secondary: https://pandia.pro/actualite/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Apandia.pro+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Apandia.pro+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: une_ia_par_jour
+  name: Une IA par jour
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: blog
+  urls:
+    primary: https://www.uneiaparjour.fr/
+    secondary: https://www.uneiaparjour.fr/lectures-partagees/
+    rss: null
+    extra: &id001
+    - https://uneiaparjour.substack.com/
+  verification:
+    primary_method: configured_source
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  notes: Site principal, page Lectures et newsletter Substack retrouvés lors de l'audit web du 2026-09-10.
+  discovery_urls:
+    primary: https://www.uneiaparjour.fr/
+    secondary: https://www.uneiaparjour.fr/lectures-partagees/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Auneiaparjour.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Auneiaparjour.fr+AI
+    extra: *id001
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: veille_securite_ia_robotique
+  name: Veille Sécurité IA/Robotique
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: watch
+  urls:
+    primary: https://iasecurite.wordpress.com/
+    secondary: null
+    rss: null
+    extra: &id002
+    - https://veillecyberland.wordpress.com/
+  verification:
+    primary_method: configured_source
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  notes: Site Veille Sécurité IA identifié directement lors de l'audit web du 2026-09-10.
+  discovery_urls:
+    primary: https://iasecurite.wordpress.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aiasecurite.wordpress.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aiasecurite.wordpress.com+AI
+    extra: *id002
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: journal_cnrs_ia
+  name: Journal du CNRS - IA
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: institutional_media
+  urls:
+    primary: https://lejournal.cnrs.fr/
+    secondary: https://lejournal.cnrs.fr/intelligence-artificielle
+    rss: https://lejournal.cnrs.fr/rss/2815
+  verification:
+    primary_method: rss_plus_section
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://lejournal.cnrs.fr/
+    secondary: https://lejournal.cnrs.fr/intelligence-artificielle
+    rss: https://lejournal.cnrs.fr/rss/2815
+    site_search_ai: https://www.google.com/search?q=site%3Alejournal.cnrs.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Alejournal.cnrs.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: paul_jorion_ia
+  name: Paul Jorion - catégorie IA
+  active: true
+  usages:
+  - presse
+  country: BE
+  language: fr
+  type: blog
+  urls:
+    primary: https://www.pauljorion.com/blog/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: category_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.pauljorion.com/blog/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Apauljorion.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Apauljorion.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: les_outils_ia
+  name: Les Outils IA
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: media
+  urls:
+    primary: https://www.lesoutilsia.fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.lesoutilsia.fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Alesoutilsia.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Alesoutilsia.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: openai_france
+  name: OpenAI France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://openai.com/fr-FR/
+    secondary: https://openai.com/fr-FR/news/
+    rss: https://openai.com/news/rss.xml
+  verification:
+    primary_method: official_page_plus_rss
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://openai.com/fr-FR/
+    secondary: https://openai.com/fr-FR/news/
+    rss: https://openai.com/news/rss.xml
+    site_search_ai: https://www.google.com/search?q=site%3Aopenai.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aopenai.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: mistral_ai
+  name: Mistral AI
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: en
+  type: official
+  urls:
+    primary: https://mistral.ai/
+    secondary: https://mistral.ai/news/
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://mistral.ai/
+    secondary: https://mistral.ai/news/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Amistral.ai+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Amistral.ai+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: google_france
+  name: Google France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://blog.google/intl/fr-fr/
+    secondary: null
+    rss: https://blog.google/intl/fr-fr/rss/
+  verification:
+    primary_method: rss_plus_official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://blog.google/intl/fr-fr/
+    secondary: null
+    rss: https://blog.google/intl/fr-fr/rss/
+    site_search_ai: https://www.google.com/search?q=site%3Ablog.google+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ablog.google+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: microsoft_france
+  name: Microsoft France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://news.microsoft.com/fr-fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://news.microsoft.com/fr-fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anews.microsoft.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anews.microsoft.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: nvidia_france
+  name: NVIDIA France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://www.nvidia.com/fr-fr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  notes: Utiliser une version française lorsqu'elle existe.
+  discovery_urls:
+    primary: https://www.nvidia.com/fr-fr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anvidia.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anvidia.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: aws_france
+  name: AWS France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://aws.amazon.com/fr/
+    secondary: https://aws.amazon.com/fr/blogs/france/
+    rss: null
+  verification:
+    primary_method: official_blog_or_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://aws.amazon.com/fr/
+    secondary: https://aws.amazon.com/fr/blogs/france/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aaws.amazon.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aaws.amazon.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: ibm_france
+  name: IBM France
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: official
+  urls:
+    primary: https://www.ibm.com/fr-fr
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.ibm.com/fr-fr
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aibm.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aibm.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: inria
+  name: Inria
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: institution
+  urls:
+    primary: https://www.inria.fr/
+    secondary: https://www.inria.fr/fr/actualites
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.inria.fr/
+    secondary: https://www.inria.fr/fr/actualites
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ainria.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ainria.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: cnrs
+  name: CNRS
+  active: true
+  usages:
+  - presse
+  country: FR
+  language: fr
+  type: institution
+  urls:
+    primary: https://www.cnrs.fr/
+    secondary: https://www.cnrs.fr/fr/actualite
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.cnrs.fr/
+    secondary: https://www.cnrs.fr/fr/actualite
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acnrs.fr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acnrs.fr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: openai_news
+  name: OpenAI News
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official
+  urls:
+    primary: https://openai.com/news/
+    secondary: null
+    rss: https://openai.com/news/rss.xml
+  verification:
+    primary_method: rss_plus_official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://openai.com/news/
+    secondary: null
+    rss: https://openai.com/news/rss.xml
+    site_search_ai: https://www.google.com/search?q=site%3Aopenai.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aopenai.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: anthropic_news
+  name: Anthropic News
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official
+  urls:
+    primary: https://www.anthropic.com/news
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.anthropic.com/news
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aanthropic.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aanthropic.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: google_deepmind_blog
+  name: Google DeepMind Blog
+  active: true
+  usages:
+  - presse
+  country: GB
+  language: en
+  type: official_research
+  urls:
+    primary: https://deepmind.google/discover/blog/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://deepmind.google/discover/blog/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Adeepmind.google+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Adeepmind.google+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: google_research_blog
+  name: Google Research Blog
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official_research
+  urls:
+    primary: https://research.google/blog/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://research.google/blog/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aresearch.google+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aresearch.google+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: microsoft_research_blog
+  name: Microsoft Research Blog
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official_research
+  urls:
+    primary: https://www.microsoft.com/en-us/research/blog/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.microsoft.com/en-us/research/blog/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Amicrosoft.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Amicrosoft.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: nvidia_research
+  name: NVIDIA Research
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official_research
+  urls:
+    primary: https://research.nvidia.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_research
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://research.nvidia.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aresearch.nvidia.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aresearch.nvidia.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: huggingface_blog
+  name: Hugging Face Blog
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: official
+  urls:
+    primary: https://huggingface.co/blog
+    secondary: null
+    rss: https://huggingface.co/blog/feed.xml
+  verification:
+    primary_method: rss_plus_official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://huggingface.co/blog
+    secondary: null
+    rss: https://huggingface.co/blog/feed.xml
+    site_search_ai: https://www.google.com/search?q=site%3Ahuggingface.co+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ahuggingface.co+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: allen_ai_news
+  name: Allen Institute for AI - News
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://allenai.org/news
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://allenai.org/news
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aallenai.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aallenai.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: stanford_hai_news
+  name: Stanford HAI News
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://hai.stanford.edu/news
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://hai.stanford.edu/news
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ahai.stanford.edu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ahai.stanford.edu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: stanford_crfm
+  name: Stanford CRFM
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://crfm.stanford.edu/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://crfm.stanford.edu/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acrfm.stanford.edu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acrfm.stanford.edu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: berkeley_bair
+  name: Berkeley BAIR Blog
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://bair.berkeley.edu/blog/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_blog
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://bair.berkeley.edu/blog/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Abair.berkeley.edu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Abair.berkeley.edu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: mit_csail
+  name: MIT CSAIL News
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://www.csail.mit.edu/news
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.csail.mit.edu/news
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acsail.mit.edu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acsail.mit.edu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: uk_aisi
+  name: UK AI Security Institute Research
+  active: true
+  usages:
+  - presse
+  country: GB
+  language: en
+  type: government
+  urls:
+    primary: https://www.aisi.gov.uk/research
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_research
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.aisi.gov.uk/research
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aaisi.gov.uk+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aaisi.gov.uk+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: rest_of_world
+  name: Rest of World
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: media
+  urls:
+    primary: https://restofworld.org/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://restofworld.org/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Arestofworld.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Arestofworld.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: reuters
+  name: Reuters
+  active: true
+  usages:
+  - presse
+  country: INT
+  language: en
+  type: news_agency
+  urls:
+    primary: https://www.reuters.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: search_or_topic_pages
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.reuters.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Areuters.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Areuters.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: arxiv
+  name: arXiv
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_repository
+  urls:
+    primary: https://arxiv.org/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: search_or_category
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://arxiv.org/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aarxiv.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aarxiv.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: miri
+  name: Machine Intelligence Research Institute
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research_institution
+  urls:
+    primary: https://intelligence.org/all-posts/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_posts
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://intelligence.org/all-posts/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aintelligence.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aintelligence.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: cerre
+  name: CERRE
+  active: true
+  usages:
+  - presse
+  country: EU
+  language: en
+  type: think_tank
+  urls:
+    primary: https://cerre.eu/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://cerre.eu/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acerre.eu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acerre.eu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: bsa_ai_policy
+  name: BSA AI Policy Filings
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: policy
+  urls:
+    primary: https://ai.bsa.org/policy-filings/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_filings
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://ai.bsa.org/policy-filings/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aai.bsa.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aai.bsa.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: ai_tribune
+  name: AI Tribune
+  active: true
+  usages:
+  - presse
+  country: INT
+  language: en
+  type: media
+  urls:
+    primary: https://aitribune.org/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://aitribune.org/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aaitribune.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aaitribune.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: next_ai_praxis
+  name: Next AI Praxis
+  active: true
+  usages:
+  - presse
+  country: INT
+  language: en
+  type: research
+  urls:
+    primary: https://nextaipraxis.com/research/governance
+    secondary: null
+    rss: null
+  verification:
+    primary_method: research_page
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://nextaipraxis.com/research/governance
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anextaipraxis.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anextaipraxis.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: ai_policy_pulse
+  name: AI Policy Pulse
+  active: true
+  usages:
+  - presse
+  country: INT
+  language: en
+  type: policy
+  urls:
+    primary: https://www.aipolicypulse.com/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: homepage_or_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.aipolicypulse.com/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aaipolicypulse.com+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aaipolicypulse.com+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: eu_ai_office
+  name: European Commission AI Office
+  active: true
+  usages:
+  - presse
+  country: EU
+  language: en
+  type: government
+  urls:
+    primary: https://digital-strategy.ec.europa.eu/en/policies/ai-office
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_policy_page
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://digital-strategy.ec.europa.eu/en/policies/ai-office
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Adigital-strategy.ec.europa.eu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Adigital-strategy.ec.europa.eu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: heise_ai
+  name: Heise - Künstliche Intelligenz
+  active: true
+  usages:
+  - presse
+  country: DE
+  language: de
+  type: media
+  urls:
+    primary: https://www.heise.de/thema/Kuenstliche-Intelligenz
+    secondary: https://www.heise.de/thema/KI_Update
+    rss: null
+  verification:
+    primary_method: topic_pages
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.heise.de/thema/Kuenstliche-Intelligenz
+    secondary: https://www.heise.de/thema/KI_Update
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aheise.de+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aheise.de+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: greece_ai
+  name: AI Greece
+  active: true
+  usages:
+  - presse
+  country: GR
+  language: el
+  type: government
+  urls:
+    primary: https://ai.gov.gr/
+    secondary: https://ai.gov.gr/updates/
+    rss: null
+  verification:
+    primary_method: official_updates
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://ai.gov.gr/
+    secondary: https://ai.gov.gr/updates/
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aai.gov.gr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aai.gov.gr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: us_ai_gov
+  name: AI.gov
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: government
+  urls:
+    primary: https://www.ai.gov/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.ai.gov/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aai.gov+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aai.gov+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: caidp
+  name: CAIDP
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: policy
+  urls:
+    primary: https://www.caidp.org/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.caidp.org/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acaidp.org+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acaidp.org+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: iaps
+  name: IAPS Research
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: research
+  urls:
+    primary: https://www.iaps.ai/ourresearch2
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_research
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.iaps.ai/ourresearch2
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aiaps.ai+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aiaps.ai+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: brookings_fca
+  name: Brookings - Forum for Cooperation on AI
+  active: true
+  usages:
+  - presse
+  country: US
+  language: en
+  type: think_tank
+  urls:
+    primary: https://www.brookings.edu/projects/the-forum-for-cooperation-on-artificial-intelligence/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: project_page
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.brookings.edu/projects/the-forum-for-cooperation-on-artificial-intelligence/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Abrookings.edu+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Abrookings.edu+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: china_cac
+  name: Cyberspace Administration of China
+  active: true
+  usages:
+  - presse
+  country: CN
+  language: zh
+  type: government
+  urls:
+    primary: https://www.cac.gov.cn/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.cac.gov.cn/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Acac.gov.cn+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Acac.gov.cn+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: japan_aisi
+  name: Japan AI Safety Institute
+  active: true
+  usages:
+  - presse
+  country: JP
+  language: ja
+  type: government
+  urls:
+    primary: https://aisi.go.jp/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://aisi.go.jp/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aaisi.go.jp+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aaisi.go.jp+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: japan_cao_ai
+  name: Japan Cabinet Office - AI
+  active: true
+  usages:
+  - presse
+  country: JP
+  language: ja
+  type: government
+  urls:
+    primary: https://www8.cao.go.jp/cstp/ai/index.html
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_policy_page
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www8.cao.go.jp/cstp/ai/index.html
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Awww8.cao.go.jp+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Awww8.cao.go.jp+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: japan_meti
+  name: Japan METI
+  active: true
+  usages:
+  - presse
+  country: JP
+  language: ja
+  type: government
+  urls:
+    primary: https://www.meti.go.jp/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.meti.go.jp/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ameti.go.jp+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ameti.go.jp+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: korea_nia
+  name: National Information Society Agency Korea
+  active: true
+  usages:
+  - presse
+  country: KR
+  language: ko
+  type: government
+  urls:
+    primary: https://www.nia.or.kr/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.nia.or.kr/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ania.or.kr+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ania.or.kr+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: india_ai
+  name: IndiaAI
+  active: true
+  usages:
+  - presse
+  country: IN
+  language: en
+  type: government
+  urls:
+    primary: https://indiaai.gov.in/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://indiaai.gov.in/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aindiaai.gov.in+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aindiaai.gov.in+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: india_meity_ai
+  name: India MeitY - AI & Emerging Technologies
+  active: true
+  usages:
+  - presse
+  country: IN
+  language: en
+  type: government
+  urls:
+    primary: https://www.meity.gov.in/ministry/our-groups/details/ai-emerging-technologies-division-QN5EDOtQWa
+    secondary: https://www.meity.gov.in/documents/orders-and-notices
+    rss: null
+  verification:
+    primary_method: official_division_plus_notices
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.meity.gov.in/ministry/our-groups/details/ai-emerging-technologies-division-QN5EDOtQWa
+    secondary: https://www.meity.gov.in/documents/orders-and-notices
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ameity.gov.in+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ameity.gov.in+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: singapore_imda_ai
+  name: Singapore IMDA - AI
+  active: true
+  usages:
+  - presse
+  country: SG
+  language: en
+  type: government
+  urls:
+    primary: https://www.imda.gov.sg/AI
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_ai_page
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.imda.gov.sg/AI
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aimda.gov.sg+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aimda.gov.sg+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: indonesia_komdigi
+  name: Indonesia Komdigi
+  active: true
+  usages:
+  - presse
+  country: ID
+  language: id
+  type: government
+  urls:
+    primary: https://www.komdigi.go.id/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.komdigi.go.id/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Akomdigi.go.id+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Akomdigi.go.id+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: thailand_nrct
+  name: Thailand NRCT
+  active: true
+  usages:
+  - presse
+  country: TH
+  language: th
+  type: government
+  urls:
+    primary: https://www.nrct.go.th/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.nrct.go.th/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anrct.go.th+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anrct.go.th+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: uae_ai
+  name: UAE AI Office
+  active: true
+  usages:
+  - presse
+  country: AE
+  language: en
+  type: government
+  urls:
+    primary: https://ai.gov.ae/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://ai.gov.ae/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aai.gov.ae+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aai.gov.ae+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: saudi_sdaia
+  name: Saudi SDAIA
+  active: true
+  usages:
+  - presse
+  country: SA
+  language: en
+  type: government
+  urls:
+    primary: https://sdaia.gov.sa/en/MediaCenter/Pages/ai-year.aspx
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_media_center
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://sdaia.gov.sa/en/MediaCenter/Pages/ai-year.aspx
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Asdaia.gov.sa+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Asdaia.gov.sa+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: israel_gov
+  name: Government of Israel
+  active: true
+  usages:
+  - presse
+  country: IL
+  language: he
+  type: government
+  urls:
+    primary: https://www.gov.il/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.gov.il/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Agov.il+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Agov.il+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: israel_knesset
+  name: Knesset
+  active: true
+  usages:
+  - presse
+  country: IL
+  language: he
+  type: government
+  urls:
+    primary: https://main.knesset.gov.il/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://main.knesset.gov.il/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Amain.knesset.gov.il+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Amain.knesset.gov.il+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: russia_government
+  name: Government of Russia
+  active: true
+  usages:
+  - presse
+  country: RU
+  language: ru
+  type: government
+  urls:
+    primary: https://government.ru/news/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://government.ru/news/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Agovernment.ru+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Agovernment.ru+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: brazil_mcti
+  name: Brazil MCTI
+  active: true
+  usages:
+  - presse
+  country: BR
+  language: pt
+  type: government
+  urls:
+    primary: https://www.gov.br/mcti/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.gov.br/mcti/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Agov.br+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Agov.br+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: brazil_governo_digital_ai
+  name: Brazil Governo Digital - IA
+  active: true
+  usages:
+  - presse
+  country: BR
+  language: pt
+  type: government
+  urls:
+    primary: https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_publications
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial-1/publicacoes
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Agov.br+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Agov.br+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: nigeria_ncair
+  name: Nigeria NCAIR
+  active: true
+  usages:
+  - presse
+  country: NG
+  language: en
+  type: government
+  urls:
+    primary: https://ncair.nitda.gov.ng/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://ncair.nitda.gov.ng/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Ancair.nitda.gov.ng+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Ancair.nitda.gov.ng+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: nigeria_nitda
+  name: Nigeria NITDA
+  active: true
+  usages:
+  - presse
+  country: NG
+  language: en
+  type: government
+  urls:
+    primary: https://nitda.gov.ng/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://nitda.gov.ng/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Anitda.gov.ng+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Anitda.gov.ng+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: kenya_ict
+  name: Kenya Ministry of ICT
+  active: true
+  usages:
+  - presse
+  country: KE
+  language: en
+  type: government
+  urls:
+    primary: https://www.ict.go.ke/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.ict.go.ke/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aict.go.ke+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aict.go.ke+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: ghana_moc
+  name: Ghana Ministry of Communication
+  active: true
+  usages:
+  - presse
+  country: GH
+  language: en
+  type: government
+  urls:
+    primary: https://moc.gov.gh/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://moc.gov.gh/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Amoc.gov.gh+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Amoc.gov.gh+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: south_africa_gov
+  name: South African Government
+  active: true
+  usages:
+  - presse
+  country: ZA
+  language: en
+  type: government
+  urls:
+    primary: https://www.gov.za/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.gov.za/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Agov.za+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Agov.za+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: south_africa_parliament
+  name: Parliament of South Africa
+  active: true
+  usages:
+  - presse
+  country: ZA
+  language: en
+  type: government
+  urls:
+    primary: https://www.parliament.gov.za/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site_search
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.parliament.gov.za/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aparliament.gov.za+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aparliament.gov.za+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: australia_industry
+  name: Australian Department of Industry
+  active: true
+  usages:
+  - presse
+  country: AU
+  language: en
+  type: government
+  urls:
+    primary: https://www.industry.gov.au/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_site
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.industry.gov.au/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aindustry.gov.au+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aindustry.gov.au+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+- id: australia_industry_minister
+  name: Australian Industry Minister
+  active: true
+  usages:
+  - presse
+  country: AU
+  language: en
+  type: government
+  urls:
+    primary: https://www.minister.industry.gov.au/
+    secondary: null
+    rss: null
+  verification:
+    primary_method: official_news
+    zero_result_method: targeted_site_search
+    temporal_check_required: true
+  discovery_urls:
+    primary: https://www.minister.industry.gov.au/
+    secondary: null
+    rss: null
+    site_search_ai: https://www.google.com/search?q=site%3Aminister.industry.gov.au+%28%22intelligence+artificielle%22+OR+AI%29
+    site_search_recent: https://www.google.com/search?q=site%3Aminister.industry.gov.au+AI
+  audit_status: operational
+  audit:
+    audited_on: '2026-09-10'
+    primary_url_present: true
+    secondary_check_url_present: true
+    temporal_check_required: true
+audit_summary:
+  total_entries: 95
+  active_entries: 94
+  inactive_or_unresolved_entries: 1
+  entries_without_any_discovery_url: 0
+  unresolved_entries:
+  - ia_news
+  definition_of_complete: 'Complet signifie ici: chaque source active dispose d''au moins une URL directe ou de rubrique et d''une URL explicite de contrôle secondaire.
+    Cela ne signifie pas toutes les pages publiées par chaque domaine.'

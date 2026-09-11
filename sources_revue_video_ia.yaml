@@ -1,0 +1,1847 @@
+schema_version: 1
+updated_at: '2026-09-10'
+purpose: Référentiel des points de découverte autorisés pour la revue vidéo IA hebdomadaire.
+scope:
+  organizations_and_institutions_expected: 29
+  conferences_expected: 9
+  reference_people_expected: 86
+  total_entries_expected: 124
+rules:
+  global_discovery_space: true
+  use_all_active_entries: true
+  no_geographic_or_language_priority: true
+  collection_point_by_point_before_clustering: true
+  zero_result_requires_secondary_check: true
+  temporal_consistency_check_required: true
+  identity_verification_for_people: true
+  no_invented_channel_urls: true
+  fallback_policy: Quand aucun canal direct n'est vérifié, utiliser youtube_search et l'URL officielle comme points de découverte, puis effectuer
+    le second contrôle indépendant.
+  important:
+  - Une URL de recherche YouTube ciblée est volontairement conservée pour chaque entrée afin qu'aucun point de découverte ne soit dépourvu d'URL.
+  - Un champ youtube_channel nul signifie qu'aucun handle direct n'a été affirmé sans vérification suffisante.
+  - Pour les personnes, vérifier l'identité et l'affiliation courante avant de retenir une vidéo.
+  - Le registre de collecte doit contenir un statut explicite pour chaque entrée active avant clustering, déduplication et sélection.
+sources:
+- id: openai
+  name: OpenAI
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://openai.com/
+    youtube_channel: https://www.youtube.com/@OpenAI
+    youtube_search: https://www.youtube.com/results?search_query=OpenAI
+    web_search: https://www.google.com/search?q=%22OpenAI%22
+  verification:
+    primary_method: verified_direct_channel_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: anthropic
+  name: Anthropic
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://www.anthropic.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Anthropic
+    web_search: https://www.google.com/search?q=%22Anthropic%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: google_deepmind
+  name: Google DeepMind
+  active: true
+  kind: organization
+  country: GB
+  urls:
+    official: https://deepmind.google/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Google+DeepMind
+    web_search: https://www.google.com/search?q=%22Google+DeepMind%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: google_research
+  name: Google Research
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://research.google/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Google+Research
+    web_search: https://www.google.com/search?q=%22Google+Research%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: microsoft_research
+  name: Microsoft Research
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://www.microsoft.com/en-us/research/
+    youtube_channel: https://www.youtube.com/@MicrosoftResearch
+    youtube_search: https://www.youtube.com/results?search_query=Microsoft+Research
+    web_search: https://www.google.com/search?q=%22Microsoft+Research%22
+  verification:
+    primary_method: verified_direct_channel_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: microsoft_ai
+  name: Microsoft AI
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://microsoft.ai/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Microsoft+AI
+    web_search: https://www.google.com/search?q=%22Microsoft+AI%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: meta_ai
+  name: Meta AI
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://ai.meta.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Meta+AI
+    web_search: https://www.google.com/search?q=%22Meta+AI%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: fair
+  name: FAIR
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://ai.meta.com/research/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=FAIR
+    web_search: https://www.google.com/search?q=%22FAIR%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: mistral_ai
+  name: Mistral AI
+  active: true
+  kind: organization
+  country: FR
+  urls:
+    official: https://mistral.ai/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Mistral+AI
+    web_search: https://www.google.com/search?q=%22Mistral+AI%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: nvidia
+  name: NVIDIA
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://www.nvidia.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=NVIDIA
+    web_search: https://www.google.com/search?q=%22NVIDIA%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: nvidia_research
+  name: NVIDIA Research
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://research.nvidia.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=NVIDIA+Research
+    web_search: https://www.google.com/search?q=%22NVIDIA+Research%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: hugging_face
+  name: Hugging Face
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://huggingface.co/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Hugging+Face
+    web_search: https://www.google.com/search?q=%22Hugging+Face%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: cohere
+  name: Cohere
+  active: true
+  kind: organization
+  country: CA
+  urls:
+    official: https://cohere.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Cohere
+    web_search: https://www.google.com/search?q=%22Cohere%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: ai2
+  name: Allen Institute for AI (AI2)
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://allenai.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Allen+Institute+for+AI+%28AI2%29
+    web_search: https://www.google.com/search?q=%22Allen+Institute+for+AI+%28AI2%29%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: stanford_hai
+  name: Stanford HAI
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://hai.stanford.edu/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Stanford+HAI
+    web_search: https://www.google.com/search?q=%22Stanford+HAI%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: stanford_sail
+  name: Stanford SAIL
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://ai.stanford.edu/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Stanford+SAIL
+    web_search: https://www.google.com/search?q=%22Stanford+SAIL%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: stanford_crfm
+  name: Stanford CRFM
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://crfm.stanford.edu/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Stanford+CRFM
+    web_search: https://www.google.com/search?q=%22Stanford+CRFM%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: berkeley_bair
+  name: Berkeley BAIR
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://bair.berkeley.edu/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Berkeley+BAIR
+    web_search: https://www.google.com/search?q=%22Berkeley+BAIR%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: berkeley_chai
+  name: Berkeley CHAI
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://humancompatible.ai/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Berkeley+CHAI
+    web_search: https://www.google.com/search?q=%22Berkeley+CHAI%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: mit_csail
+  name: MIT CSAIL
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://www.csail.mit.edu/
+    youtube_channel: https://www.youtube.com/@MITCSAIL
+    youtube_search: https://www.youtube.com/results?search_query=MIT+CSAIL
+    web_search: https://www.google.com/search?q=%22MIT+CSAIL%22
+  verification:
+    primary_method: verified_direct_channel_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: carnegie_mellon
+  name: Carnegie Mellon University
+  active: true
+  kind: organization
+  country: US
+  urls:
+    official: https://www.cmu.edu/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Carnegie+Mellon+University
+    web_search: https://www.google.com/search?q=%22Carnegie+Mellon+University%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: mila
+  name: Mila
+  active: true
+  kind: organization
+  country: CA
+  urls:
+    official: https://mila.quebec/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Mila
+    web_search: https://www.google.com/search?q=%22Mila%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: vector_institute
+  name: Vector Institute
+  active: true
+  kind: organization
+  country: CA
+  urls:
+    official: https://vectorinstitute.ai/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Vector+Institute
+    web_search: https://www.google.com/search?q=%22Vector+Institute%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: amii
+  name: Amii
+  active: true
+  kind: organization
+  country: CA
+  urls:
+    official: https://www.amii.ca/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Amii
+    web_search: https://www.google.com/search?q=%22Amii%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: oxford
+  name: University of Oxford
+  active: true
+  kind: organization
+  country: GB
+  urls:
+    official: https://www.ox.ac.uk/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=University+of+Oxford
+    web_search: https://www.google.com/search?q=%22University+of+Oxford%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: cambridge
+  name: University of Cambridge
+  active: true
+  kind: organization
+  country: GB
+  urls:
+    official: https://www.cam.ac.uk/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=University+of+Cambridge
+    web_search: https://www.google.com/search?q=%22University+of+Cambridge%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: ucl
+  name: University College London
+  active: true
+  kind: organization
+  country: GB
+  urls:
+    official: https://www.ucl.ac.uk/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=University+College+London
+    web_search: https://www.google.com/search?q=%22University+College+London%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: eth_zurich
+  name: ETH Zürich
+  active: true
+  kind: organization
+  country: CH
+  urls:
+    official: https://ethz.ch/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=ETH+Z%C3%BCrich
+    web_search: https://www.google.com/search?q=%22ETH+Z%C3%BCrich%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: epfl
+  name: EPFL
+  active: true
+  kind: organization
+  country: CH
+  urls:
+    official: https://www.epfl.ch/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=EPFL
+    web_search: https://www.google.com/search?q=%22EPFL%22
+  verification:
+    primary_method: youtube_targeted_search_plus_official_site
+    zero_result_method: independent_web_search_then_official_site_video_or_news_pages
+    temporal_check_required: true
+- id: neurips
+  name: NeurIPS
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://neurips.cc/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=NeurIPS
+    web_search: https://www.google.com/search?q=%22NeurIPS%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: icml
+  name: ICML
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://icml.cc/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=ICML
+    web_search: https://www.google.com/search?q=%22ICML%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: iclr
+  name: ICLR
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://iclr.cc/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=ICLR
+    web_search: https://www.google.com/search?q=%22ICLR%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: acl
+  name: ACL
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://www.aclweb.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=ACL
+    web_search: https://www.google.com/search?q=%22ACL%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: emnlp
+  name: EMNLP
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://www.emnlp.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=EMNLP
+    web_search: https://www.google.com/search?q=%22EMNLP%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: cvpr
+  name: CVPR
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://cvpr.thecvf.com/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=CVPR
+    web_search: https://www.google.com/search?q=%22CVPR%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: aaai
+  name: AAAI
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://aaai.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=AAAI
+    web_search: https://www.google.com/search?q=%22AAAI%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: corl
+  name: Conference on Robot Learning (CoRL)
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://www.corl.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Conference+on+Robot+Learning+%28CoRL%29
+    web_search: https://www.google.com/search?q=%22Conference+on+Robot+Learning+%28CoRL%29%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: rss
+  name: 'Robotics: Science and Systems (RSS)'
+  active: true
+  kind: conference
+  country: INT
+  urls:
+    official: https://roboticsconference.org/
+    youtube_channel: null
+    youtube_search: https://www.youtube.com/results?search_query=Robotics%3A+Science+and+Systems+%28RSS%29
+    web_search: https://www.google.com/search?q=%22Robotics%3A+Science+and+Systems+%28RSS%29%22
+  verification:
+    primary_method: conference_site_plus_youtube_targeted_search
+    zero_result_method: program_or_proceedings_plus_independent_video_search
+    temporal_check_required: true
+- id: person_sam_altman
+  name: Sam Altman
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://blog.samaltman.com/
+    youtube_search: https://www.youtube.com/results?search_query=%22Sam+Altman%22+AI
+    web_search: https://www.google.com/search?q=%22Sam+Altman+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_greg_brockman
+  name: Greg Brockman
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Greg+Brockman%22+AI
+    web_search: https://www.google.com/search?q=%22Greg+Brockman+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jakub_pachocki
+  name: Jakub Pachocki
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jakub+Pachocki%22+AI
+    web_search: https://www.google.com/search?q=%22Jakub+Pachocki+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_mark_chen
+  name: Mark Chen
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Mark+Chen%22+AI
+    web_search: https://www.google.com/search?q=%22Mark+Chen+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_noam_brown
+  name: Noam Brown
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Noam+Brown%22+AI
+    web_search: https://www.google.com/search?q=%22Noam+Brown+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_wojciech_zaremba
+  name: Wojciech Zaremba
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Wojciech+Zaremba%22+AI
+    web_search: https://www.google.com/search?q=%22Wojciech+Zaremba+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jerry_tworek
+  name: Jerry Tworek
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jerry+Tworek%22+AI
+    web_search: https://www.google.com/search?q=%22Jerry+Tworek+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_dario_amodei
+  name: Dario Amodei
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Dario+Amodei%22+AI
+    web_search: https://www.google.com/search?q=%22Dario+Amodei+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daniela_amodei
+  name: Daniela Amodei
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Daniela+Amodei%22+AI
+    web_search: https://www.google.com/search?q=%22Daniela+Amodei+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_boris_cherny
+  name: Boris Cherny
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Boris+Cherny%22+AI
+    web_search: https://www.google.com/search?q=%22Boris+Cherny+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_chris_olah
+  name: Chris Olah
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Chris+Olah%22+AI
+    web_search: https://www.google.com/search?q=%22Chris+Olah+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jared_kaplan
+  name: Jared Kaplan
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jared+Kaplan%22+AI
+    web_search: https://www.google.com/search?q=%22Jared+Kaplan+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_amanda_askell
+  name: Amanda Askell
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Amanda+Askell%22+AI
+    web_search: https://www.google.com/search?q=%22Amanda+Askell+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jan_leike
+  name: Jan Leike
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jan+Leike%22+AI
+    web_search: https://www.google.com/search?q=%22Jan+Leike+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jack_clark
+  name: Jack Clark
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jack+Clark%22+AI
+    web_search: https://www.google.com/search?q=%22Jack+Clark+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_sam_bowman
+  name: Sam Bowman
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Sam+Bowman%22+AI
+    web_search: https://www.google.com/search?q=%22Sam+Bowman+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_evan_hubinger
+  name: Evan Hubinger
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Evan+Hubinger%22+AI
+    web_search: https://www.google.com/search?q=%22Evan+Hubinger+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_demis_hassabis
+  name: Demis Hassabis
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Demis+Hassabis%22+AI
+    web_search: https://www.google.com/search?q=%22Demis+Hassabis+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_koray_kavukcuoglu
+  name: Koray Kavukcuoglu
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Koray+Kavukcuoglu%22+AI
+    web_search: https://www.google.com/search?q=%22Koray+Kavukcuoglu+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_david_silver
+  name: David Silver
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22David+Silver%22+AI
+    web_search: https://www.google.com/search?q=%22David+Silver+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_oriol_vinyals
+  name: Oriol Vinyals
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Oriol+Vinyals%22+AI
+    web_search: https://www.google.com/search?q=%22Oriol+Vinyals+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_shane_legg
+  name: Shane Legg
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Shane+Legg%22+AI
+    web_search: https://www.google.com/search?q=%22Shane+Legg+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jeff_dean
+  name: Jeff Dean
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jeff+Dean%22+AI
+    web_search: https://www.google.com/search?q=%22Jeff+Dean+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_quoc_le
+  name: Quoc Le
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Quoc+Le%22+AI
+    web_search: https://www.google.com/search?q=%22Quoc+Le+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_arthur_mensch
+  name: Arthur Mensch
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Arthur+Mensch%22+AI
+    web_search: https://www.google.com/search?q=%22Arthur+Mensch+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_guillaume_lample
+  name: Guillaume Lample
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Guillaume+Lample%22+AI
+    web_search: https://www.google.com/search?q=%22Guillaume+Lample+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_timothée_lacroix
+  name: Timothée Lacroix
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Timoth%C3%A9e+Lacroix%22+AI
+    web_search: https://www.google.com/search?q=%22Timoth%C3%A9e+Lacroix+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_aidan_gomez
+  name: Aidan Gomez
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Aidan+Gomez%22+AI
+    web_search: https://www.google.com/search?q=%22Aidan+Gomez+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_joelle_pineau
+  name: Joelle Pineau
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Joelle+Pineau%22+AI
+    web_search: https://www.google.com/search?q=%22Joelle+Pineau+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jensen_huang
+  name: Jensen Huang
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jensen+Huang%22+AI
+    web_search: https://www.google.com/search?q=%22Jensen+Huang+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jim_fan
+  name: Jim Fan
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Jim+Fan%22+AI
+    web_search: https://www.google.com/search?q=%22Jim+Fan+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_bryan_catanzaro
+  name: Bryan Catanzaro
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Bryan+Catanzaro%22+AI
+    web_search: https://www.google.com/search?q=%22Bryan+Catanzaro+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_andrej_karpathy
+  name: Andrej Karpathy
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://karpathy.ai/
+    youtube_search: https://www.youtube.com/results?search_query=%22Andrej+Karpathy%22+AI
+    web_search: https://www.google.com/search?q=%22Andrej+Karpathy+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_ilya_sutskever
+  name: Ilya Sutskever
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Ilya+Sutskever%22+AI
+    web_search: https://www.google.com/search?q=%22Ilya+Sutskever+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_john_schulman
+  name: John Schulman
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22John+Schulman%22+AI
+    web_search: https://www.google.com/search?q=%22John+Schulman+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_fei_fei_li
+  name: Fei-Fei Li
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://profiles.stanford.edu/fei-fei-li
+    youtube_search: https://www.youtube.com/results?search_query=%22Fei-Fei+Li%22+AI
+    web_search: https://www.google.com/search?q=%22Fei-Fei+Li+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_geoffrey_hinton
+  name: Geoffrey Hinton
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Geoffrey+Hinton%22+AI
+    web_search: https://www.google.com/search?q=%22Geoffrey+Hinton+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_yoshua_bengio
+  name: Yoshua Bengio
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Yoshua+Bengio%22+AI
+    web_search: https://www.google.com/search?q=%22Yoshua+Bengio+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_yann_lecun
+  name: Yann LeCun
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Yann+LeCun%22+AI
+    web_search: https://www.google.com/search?q=%22Yann+LeCun+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_richard_sutton
+  name: Richard Sutton
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Richard+Sutton%22+AI
+    web_search: https://www.google.com/search?q=%22Richard+Sutton+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_christopher_manning
+  name: Christopher Manning
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://nlp.stanford.edu/~manning/
+    youtube_search: https://www.youtube.com/results?search_query=%22Christopher+Manning%22+AI
+    web_search: https://www.google.com/search?q=%22Christopher+Manning+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_percy_liang
+  name: Percy Liang
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://cs.stanford.edu/~pliang/
+    youtube_search: https://www.youtube.com/results?search_query=%22Percy+Liang%22+AI
+    web_search: https://www.google.com/search?q=%22Percy+Liang+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_stuart_russell
+  name: Stuart Russell
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://people.eecs.berkeley.edu/~russell/
+    youtube_search: https://www.youtube.com/results?search_query=%22Stuart+Russell%22+AI
+    web_search: https://www.google.com/search?q=%22Stuart+Russell+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_françois_chollet
+  name: François Chollet
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://fchollet.com/
+    youtube_search: https://www.youtube.com/results?search_query=%22Fran%C3%A7ois+Chollet%22+AI
+    web_search: https://www.google.com/search?q=%22Fran%C3%A7ois+Chollet+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_jeremy_howard
+  name: Jeremy Howard
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.fast.ai/about/
+    youtube_search: https://www.youtube.com/results?search_query=%22Jeremy+Howard%22+AI
+    web_search: https://www.google.com/search?q=%22Jeremy+Howard+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_thomas_wolf
+  name: Thomas Wolf
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Thomas+Wolf%22+AI
+    web_search: https://www.google.com/search?q=%22Thomas+Wolf+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_clément_delangue
+  name: Clément Delangue
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Cl%C3%A9ment+Delangue%22+AI
+    web_search: https://www.google.com/search?q=%22Cl%C3%A9ment+Delangue+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_sara_hooker
+  name: Sara Hooker
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Sara+Hooker%22+AI
+    web_search: https://www.google.com/search?q=%22Sara+Hooker+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_ali_farhadi
+  name: Ali Farhadi
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Ali+Farhadi%22+AI
+    web_search: https://www.google.com/search?q=%22Ali+Farhadi+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_pieter_abbeel
+  name: Pieter Abbeel
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://people.eecs.berkeley.edu/~pabbeel/
+    youtube_search: https://www.youtube.com/results?search_query=%22Pieter+Abbeel%22+AI
+    web_search: https://www.google.com/search?q=%22Pieter+Abbeel+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_sergey_levine
+  name: Sergey Levine
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://people.eecs.berkeley.edu/~svlevine/
+    youtube_search: https://www.youtube.com/results?search_query=%22Sergey+Levine%22+AI
+    web_search: https://www.google.com/search?q=%22Sergey+Levine+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_chelsea_finn
+  name: Chelsea Finn
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://ai.stanford.edu/~cbfinn/
+    youtube_search: https://www.youtube.com/results?search_query=%22Chelsea+Finn%22+AI
+    web_search: https://www.google.com/search?q=%22Chelsea+Finn+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daniela_rus
+  name: Daniela Rus
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://danielarus.csail.mit.edu/
+    youtube_search: https://www.youtube.com/results?search_query=%22Daniela+Rus%22+AI
+    web_search: https://www.google.com/search?q=%22Daniela+Rus+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_rodney_brooks
+  name: Rodney Brooks
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://people.csail.mit.edu/brooks/
+    youtube_search: https://www.youtube.com/results?search_query=%22Rodney+Brooks%22+AI
+    web_search: https://www.google.com/search?q=%22Rodney+Brooks+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_dorsa_sadigh
+  name: Dorsa Sadigh
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Dorsa+Sadigh%22+AI
+    web_search: https://www.google.com/search?q=%22Dorsa+Sadigh+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_dawn_song
+  name: Dawn Song
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://people.eecs.berkeley.edu/~dawnsong/
+    youtube_search: https://www.youtube.com/results?search_query=%22Dawn+Song%22+AI
+    web_search: https://www.google.com/search?q=%22Dawn+Song+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_dan_hendrycks
+  name: Dan Hendrycks
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Dan+Hendrycks%22+AI
+    web_search: https://www.google.com/search?q=%22Dan+Hendrycks+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_boaz_barak
+  name: Boaz Barak
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.boazbarak.org/
+    youtube_search: https://www.youtube.com/results?search_query=%22Boaz+Barak%22+AI
+    web_search: https://www.google.com/search?q=%22Boaz+Barak+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_paul_christiano
+  name: Paul Christiano
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Paul+Christiano%22+AI
+    web_search: https://www.google.com/search?q=%22Paul+Christiano+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_erik_brynjolfsson
+  name: Erik Brynjolfsson
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.brynjolfsson.com/
+    youtube_search: https://www.youtube.com/results?search_query=%22Erik+Brynjolfsson%22+AI
+    web_search: https://www.google.com/search?q=%22Erik+Brynjolfsson+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daron_acemoglu
+  name: Daron Acemoglu
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Daron+Acemoglu%22+AI
+    web_search: https://www.google.com/search?q=%22Daron+Acemoglu+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_david_autor
+  name: David Autor
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22David+Autor%22+AI
+    web_search: https://www.google.com/search?q=%22David+Autor+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_ethan_mollick
+  name: Ethan Mollick
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.oneusefulthing.org/
+    youtube_search: https://www.youtube.com/results?search_query=%22Ethan+Mollick%22+AI
+    web_search: https://www.google.com/search?q=%22Ethan+Mollick+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_anton_korinek
+  name: Anton Korinek
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Anton+Korinek%22+AI
+    web_search: https://www.google.com/search?q=%22Anton+Korinek+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_susan_athey
+  name: Susan Athey
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Susan+Athey%22+AI
+    web_search: https://www.google.com/search?q=%22Susan+Athey+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_ajay_agrawal
+  name: Ajay Agrawal
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Ajay+Agrawal%22+AI
+    web_search: https://www.google.com/search?q=%22Ajay+Agrawal+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daniel_rock
+  name: Daniel Rock
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Daniel+Rock%22+AI
+    web_search: https://www.google.com/search?q=%22Daniel+Rock+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_robert_seamans
+  name: Robert Seamans
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Robert+Seamans%22+AI
+    web_search: https://www.google.com/search?q=%22Robert+Seamans+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daniel_susskind
+  name: Daniel Susskind
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Daniel+Susskind%22+AI
+    web_search: https://www.google.com/search?q=%22Daniel+Susskind+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_helen_toner
+  name: Helen Toner
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Helen+Toner%22+AI
+    web_search: https://www.google.com/search?q=%22Helen+Toner+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_arvind_narayanan
+  name: Arvind Narayanan
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.cs.princeton.edu/~arvindn/
+    youtube_search: https://www.youtube.com/results?search_query=%22Arvind+Narayanan%22+AI
+    web_search: https://www.google.com/search?q=%22Arvind+Narayanan+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_sayash_kapoor
+  name: Sayash Kapoor
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://www.sayashkapoor.com/
+    youtube_search: https://www.youtube.com/results?search_query=%22Sayash+Kapoor%22+AI
+    web_search: https://www.google.com/search?q=%22Sayash+Kapoor+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_rumman_chowdhury
+  name: Rumman Chowdhury
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Rumman+Chowdhury%22+AI
+    web_search: https://www.google.com/search?q=%22Rumman+Chowdhury+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_inioluwa_deborah_raji
+  name: Inioluwa Deborah Raji
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Inioluwa+Deborah+Raji%22+AI
+    web_search: https://www.google.com/search?q=%22Inioluwa+Deborah+Raji+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_timnit_gebru
+  name: Timnit Gebru
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Timnit+Gebru%22+AI
+    web_search: https://www.google.com/search?q=%22Timnit+Gebru+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_margaret_mitchell
+  name: Margaret Mitchell
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Margaret+Mitchell%22+AI
+    web_search: https://www.google.com/search?q=%22Margaret+Mitchell+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_gary_marcus
+  name: Gary Marcus
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: https://garymarcus.substack.com/
+    youtube_search: https://www.youtube.com/results?search_query=%22Gary+Marcus%22+AI
+    web_search: https://www.google.com/search?q=%22Gary+Marcus+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_miles_brundage
+  name: Miles Brundage
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Miles+Brundage%22+AI
+    web_search: https://www.google.com/search?q=%22Miles+Brundage+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_holden_karnofsky
+  name: Holden Karnofsky
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Holden+Karnofsky%22+AI
+    web_search: https://www.google.com/search?q=%22Holden+Karnofsky+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_rob_reich
+  name: Rob Reich
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Rob+Reich%22+AI
+    web_search: https://www.google.com/search?q=%22Rob+Reich+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_daniel_ho
+  name: Daniel Ho
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Daniel+Ho%22+AI
+    web_search: https://www.google.com/search?q=%22Daniel+Ho+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_aravind_srinivas
+  name: Aravind Srinivas
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Aravind+Srinivas%22+AI
+    web_search: https://www.google.com/search?q=%22Aravind+Srinivas+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_mustafa_suleyman
+  name: Mustafa Suleyman
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Mustafa+Suleyman%22+AI
+    web_search: https://www.google.com/search?q=%22Mustafa+Suleyman+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_michael_truell
+  name: Michael Truell
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Michael+Truell%22+AI
+    web_search: https://www.google.com/search?q=%22Michael+Truell+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_scott_wu
+  name: Scott Wu
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Scott+Wu%22+AI
+    web_search: https://www.google.com/search?q=%22Scott+Wu+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
+- id: person_alexandr_wang
+  name: Alexandr Wang
+  active: true
+  kind: person
+  country: null
+  urls:
+    official_profile_or_site: null
+    youtube_search: https://www.youtube.com/results?search_query=%22Alexandr+Wang%22+AI
+    web_search: https://www.google.com/search?q=%22Alexandr+Wang+AI%22
+  verification:
+    primary_method: youtube_exact_name_search
+    zero_result_method: independent_web_search_and_current_affiliation_channels
+    identity_check_required: true
+    temporal_check_required: true
+  notes: La présence dans le référentiel sert à la découverte. Aucun bonus éditorial lié au nom.
